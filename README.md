@@ -53,7 +53,7 @@ Data: [Car Features and MSRP](https://www.kaggle.com/datasets/cooperunion/cardat
 | Finding | Action |
 |---|---|
 | 715 exact duplicate rows | Dropped |
-| Cars from model year 2000 or earlier are almost all priced at about **$2,000**, a placeholder rather than a real MSRP | Model scope set to model years 2001 to 2017 |
+| Cars from model year 2000 or earlier are mostly priced at about **$2,000** (78% at $2,500 or less), a placeholder rather than a real MSRP | Model scope set to model years 2001 to 2017 |
 | 11 hypercars priced at $500K or more (Bugatti, Maybach, ...) | Out of scope, too few to learn from |
 | `Market Category` holds comma-separated tags (71 combinations of 10 tags) | Multi-hot encoded |
 | `Popularity` has exactly one value per make | Kept, but it carries no information beyond `make` |
